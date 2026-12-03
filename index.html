@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyWeight | BMI and Weight Management</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+<h1>HealthyWeight</h1>
+<p>Interactive BMI and Weight Management Education</p>
+</header> 
+<main>
+<section>
+<h2>Welcome to HealthyWeight</h2>
+<p>
+    Learn about Body Mass Index (BMI), healthy weight management, nutrition, and physical activity.
+</p>
+<p>
+    Choose a health topic below to learn simple ways to support your health.
+</p>
+</section>
+<section>
+    <h2>Explore Health Topics</h2>
+    <label for="healthTopic">
+    Select a health topic:
+</label>
+<select id="healthTopic">
+    <option value="">-- Choose a topic --</option>
+    <option value="bmi">Understanding BMI</option>
+    <option value="weightloss">Healthy Weight Loss</option>
+    <option value="nutrition">Nutrition and Weight Management</option>
+    <option value="exercise">Physical Activity</option>
+</select>
+<p id="selectionStatus" aria-live="polite">
+    No topic selected yet.
+</p>
+<button id="showTips" type="button">
+    Show Health Tips
+</button>
+<div id="result" aria-live="polite">
+    <p>
+        Your health education information will appear here.
+    </p>
+</div>
+</section>
+<section>
+<h2>Adult BMI Calculator</h2>
+<p>
+    Explore how Body Mass Index (BMI) is calculated using fictional sample measurements. Do not enter personal health information.
+</p>
+<div class="form-row">
+    <label for="weight">Enter Weight:</label>
+
+    <input
+        type="number"
+        id="weight"
+        value="80"
+        min="1"
+        step="any"
+    >
+
+    <select id="weightUnit" aria-label="Weight unit">
+        <option value="kg">kg</option>
+        <option value="lb">lb</option>
+    </select>
+</div>
+
+<div class="form-row">
+
+    <span>Enter Height:</span>
+
+    <div id="metricHeight">
+        <input
+            type="number"
+            id="height"
+            value="175"
+            min="1"
+            step="any"
+            aria-label="Height in centimeters"
+        >
+    </div>
+
+    <div id="imperialHeight" hidden>
+
+        <input
+            type="number"
+            id="feet"
+            value="5"
+            min="0"
+            step="1"
+            aria-label="Feet"
+        >
+
+        <input
+            type="number"
+            id="inches"
+            value="9"
+            min="0"
+            max="11"
+            step="1"
+            aria-label="Inches"
+        >
+
+    </div>
+
+    <select id="heightUnit" aria-label="Height unit">
+        <option value="cm">cm</option>
+        <option value="ft">ft/in</option>
+    </select>
+
+</div>
+<button id="calculateBMI" type="button">
+    Calculate BMI
+</button>
+<div id="bmiResult" aria-live="polite">
+    <p>
+        Your sample BMI result will appear here.
+    </p>
+</div>
+<p>
+    BMI is a screening tool for adults. It does not diagnose a medical condition or fully describe a person's health.
+</p>
+</section>
+</main> 
+<footer>
+<p>
+    HealthyWeight | Interactive Health Education
+</p>
+<p>
+    For educational purposes only. This website does not provide medical advice. BMI is a screening tool, not a diagnosis.
+</p>
+<p>
+    Educational Resources:
+</p>
+<p>
+    <a href="https://odphp.health.gov/healthliteracyonline/"
+       target="_blank"
+       rel="noopener noreferrer">
+        HHS Health Literacy Online
+    </a>
+</p>
+<p>
+    <a href="https://www.cdc.gov/healthy-weight-growth/losing-weight/"
+       target="_blank"
+       rel="noopener noreferrer">
+        CDC Healthy Weight Resources
+    </a>
+</p>
+</footer> 
+</body>
+</html>
